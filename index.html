@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f2fb">
+    <meta name="description" content="A little birthday love letter for Lavanya, made with all my heart.">
+    <title>Hey Beautiful, Lavanya! ✿</title>
+    <link rel="icon" href="assets/flower.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <audio id="birthday-music" loop preload="none"></audio>
+    <input class="sr-only" id="music-file" type="file" accept="audio/*" aria-label="Choose a song from your device">
+    <div class="ambient" aria-hidden="true">
+      <span class="floaty floaty--one">✧</span>
+      <span class="floaty floaty--two">♡</span>
+      <span class="floaty floaty--three">✿</span>
+      <span class="floaty floaty--four">✦</span>
+      <span class="butterfly butterfly--one">୨୧</span>
+      <span class="butterfly butterfly--two">୨୧</span>
+    </div>
+
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Lavanya's birthday surprise, home">for my Lavanya <span>✿</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#little-world">Our little world</a>
+        <a href="#letter">A letter</a>
+        <a href="#memories">Always remember</a>
+        <a href="#last-surprise">The surprise</a>
+      </nav>
+      <div class="music-control">
+        <button class="music-button" id="music-toggle" type="button" aria-pressed="false" aria-describedby="music-status">
+          <span class="music-icon" aria-hidden="true">♫</span>
+          <span id="music-label">Choose our song</span>
+        </button>
+        <span class="sr-only" id="music-status" role="status" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <span class="hero-sparkle hero-sparkle--left" aria-hidden="true">✦</span>
+        <span class="hero-sparkle hero-sparkle--right" aria-hidden="true">✧</span>
+        <div class="hero-flower" aria-hidden="true">✿</div>
+        <p class="eyebrow">a little birthday magic, just for you</p>
+        <h1 id="hero-title">Hey Beautiful,<br><span>Lavanya!</span></h1>
+        <p class="hero-subtitle">Happy Birthday, my favourite human</p>
+        <p class="hero-note">Today the world gets to celebrate the lovely person<br class="desktop-break"> who makes my little corner of it brighter.</p>
+        <a class="button button--primary open-surprise" href="#little-world">
+          Open your surprise <span aria-hidden="true">♡</span>
+        </a>
+        <div class="hero-bottom-note"><span></span> made with so much love <span></span></div>
+        <a class="scroll-cue" href="#little-world" aria-label="Scroll to our little world"><span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="section memories-section" id="little-world" aria-labelledby="world-title">
+        <div class="section-heading">
+          <p class="eyebrow">the little things are the big things</p>
+          <h2 id="world-title">Our Little World</h2>
+          <p class="section-intro">A tiny scrapbook of my favourite person and all the moments I wish I could keep in my pocket.</p>
+        </div>
+        <div class="photo-grid" id="photo-gallery" aria-label="A scrapbook of our favourite moments"></div>
+        <p class="handwritten gallery-hint">tap a picture to peek closer <span aria-hidden="true">↗</span></p>
+      </section>
+
+      <section class="section letter-section" id="letter" aria-labelledby="letter-title">
+        <div class="section-heading">
+          <p class="eyebrow">written especially for you</p>
+          <h2 id="letter-title">A Letter For You</h2>
+          <p class="section-intro">Some things are just better when they come straight from the heart.</p>
+        </div>
+        <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="birthday-letter">
+          <span class="envelope-back" aria-hidden="true"></span>
+          <span class="letter-paper">
+            <span class="letter-paper-content">
+              <span class="letter-kicker">for my favourite girl</span>
+              <span class="letter-preview" id="letter-preview"></span>
+              <span class="letter-signoff">all my love, always <span aria-hidden="true">♡</span></span>
+            </span>
+          </span>
+          <span class="envelope-front" aria-hidden="true"></span>
+          <span class="envelope-flap" aria-hidden="true"></span>
+          <span class="envelope-seal" aria-hidden="true">L</span>
+          <span class="sr-only">Open the birthday letter</span>
+        </button>
+        <p class="envelope-hint handwritten" id="envelope-hint">click the envelope to open your letter</p>
+        <article class="letter-reveal" id="birthday-letter" hidden>
+          <div class="letter-reveal-top" aria-hidden="true">✿ &nbsp; a little love note &nbsp; ✿</div>
+          <div class="letter-body" id="letter-body"></div>
+          <p class="letter-closing">Happy birthday, my person. I love you endlessly. <span aria-hidden="true">♡</span></p>
+        </article>
+      </section>
+
+      <section class="section appreciation-section" id="memories" aria-labelledby="memories-title">
+        <div class="section-heading">
+          <p class="eyebrow">in case the universe forgets to tell you</p>
+          <h2 id="memories-title">Things I Never Want<br class="mobile-break"> You To Forget</h2>
+          <p class="section-intro">Little reminders, from me to you. Open them whenever you need a smile.</p>
+        </div>
+        <div class="appreciation-grid">
+          <button class="appreciation-card" type="button" aria-expanded="false">
+            <span class="card-number">01</span><span class="card-prompt">A little reminder</span>
+            <span class="card-reveal" hidden>You make ordinary days feel like the best days. Just by being you.</span>
+            <span class="card-plus" aria-hidden="true">＋</span>
+          </button>
+          <button class="appreciation-card" type="button" aria-expanded="false">
+            <span class="card-number">02</span><span class="card-prompt">One more thing</span>
+            <span class="card-reveal" hidden>Your heart is one of the kindest, warmest places I know.</span>
+            <span class="card-plus" aria-hidden="true">＋</span>
+          </button>
+          <button class="appreciation-card" type="button" aria-expanded="false">
+            <span class="card-number">03</span><span class="card-prompt">Just so you know</span>
+            <span class="card-reveal" hidden>You never have to earn your place in my life. You already have it, always.</span>
+            <span class="card-plus" aria-hidden="true">＋</span>
+          </button>
+          <button class="appreciation-card" type="button" aria-expanded="false">
+            <span class="card-number">04</span><span class="card-prompt">From the heart</span>
+            <span class="card-reveal" hidden>I am so, so proud of the person you are and the person you are becoming.</span>
+            <span class="card-plus" aria-hidden="true">＋</span>
+          </button>
+          <button class="appreciation-card" type="button" aria-expanded="false">
+            <span class="card-number">05</span><span class="card-prompt">Never forget this</span>
+            <span class="card-reveal" hidden>No matter where life takes us, you will always have me in your corner.</span>
+            <span class="card-plus" aria-hidden="true">＋</span>
+          </button>
+          <button class="appreciation-card" type="button" aria-expanded="false">
+            <span class="card-number">06</span><span class="card-prompt">The most important one</span>
+            <span class="card-reveal" hidden>You are loved more than all the stars, all the flowers, and all the words could ever say.</span>
+            <span class="card-plus" aria-hidden="true">＋</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="miss-section" id="miss-me" aria-labelledby="miss-title">
+        <div class="miss-flower miss-flower--left" aria-hidden="true">✿</div>
+        <div class="miss-flower miss-flower--right" aria-hidden="true">✿</div>
+        <p class="eyebrow">for a day you need a little extra love</p>
+        <h2 id="miss-title">Open When You Miss Me</h2>
+        <p class="section-intro">A tiny note to keep close for whenever we’re doing life from different places.</p>
+        <button class="sealed-note" id="sealed-note" type="button" aria-expanded="false" aria-controls="miss-message">
+          <span class="note-stamp" aria-hidden="true">♡</span>
+          <span>open me when you need me</span>
+          <span class="note-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="miss-message" id="miss-message" hidden>
+          Close your eyes for a second and picture me right there beside you, probably stealing your snacks and telling you that everything is going to be okay. Distance can do its worst; you are still my person, and I am only ever one call, one voice note, or one ridiculously long hug away. I miss you too. ♡
+        </p>
+      </section>
+
+      <section class="section gift-section" id="last-surprise" aria-labelledby="gift-title">
+        <div class="section-heading">
+          <p class="eyebrow">one last little thing</p>
+          <h2 id="gift-title">One Last Surprise</h2>
+          <p class="section-intro">One last little surprise for you, Lavanya! ♡</p>
+        </div>
+        <div class="gift-ambience" aria-hidden="true">
+          <span class="gift-float gift-float--one">♡</span>
+          <span class="gift-float gift-float--two">✦</span>
+          <span class="gift-float gift-float--three">♡</span>
+          <span class="gift-float gift-float--four">✿</span>
+          <span class="gift-float gift-float--five">♡</span>
+          <span class="gift-float gift-float--six">✧</span>
+          <span class="gift-float gift-float--seven">♡</span>
+          <span class="gift-float gift-float--eight">✿</span>
+        </div>
+        <button class="gift-button" id="gift-button" type="button" aria-label="Open Lavanya's birthday gift" aria-expanded="false" aria-controls="final-message">
+          <span class="gift-art" aria-hidden="true">
+            <span class="gift-bow"><span></span><span></span></span>
+            <span class="gift-lid"></span>
+            <span class="gift-box">
+              <span class="gift-box-side"></span>
+              <span class="gift-ribbon"></span>
+            </span>
+            <span class="gift-shadow"></span>
+          </span>
+        </button>
+        <p class="gift-hint handwritten" id="gift-hint">tap the gift to open your surprise</p>
+        <div class="final-message" id="final-message" role="region" aria-labelledby="birthday-message-title" hidden>
+          <div class="photo-stage">
+            <div class="photo-doodles" aria-hidden="true">
+              <span class="photo-doodle photo-doodle--one">♡</span>
+              <span class="photo-doodle photo-doodle--two">✦</span>
+              <span class="photo-doodle photo-doodle--three">♡</span>
+              <span class="photo-doodle photo-doodle--four">✿</span>
+              <span class="photo-doodle photo-doodle--five">✧</span>
+              <span class="photo-doodle photo-doodle--six">♡</span>
+            </div>
+            <figure class="birthday-polaroid">
+              <img src="assets/lavanya-solo.jpeg" alt="Lavanya smiling with a flower in her hair at sunset" loading="lazy" decoding="async">
+              <figcaption class="handwritten">my favourite human ♡</figcaption>
+            </figure>
+          </div>
+          <div class="birthday-copy">
+            <p class="eyebrow">a wish from my heart</p>
+            <h3 id="birthday-message-title">Happy Birthday, Lavanya! <span aria-hidden="true">💗</span></h3>
+            <p>You deserve all the happiness, love and beautiful surprises in this world. Thank you for being such a special part of my life. Keep smiling, keep shining and never stop being YOU!</p>
+            <p class="final-signoff">Forever my favourite human. Love you, bestie! ♡</p>
+          </div>
+          <button class="gift-replay" id="gift-replay" type="button">Replay the surprise <span aria-hidden="true">↻</span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span aria-hidden="true">✿</span>
+      <p>the world is sweeter with you in it, Lavanya.</p>
+      <span aria-hidden="true">♡</span>
+    </footer>
+
+    <dialog class="photo-dialog" id="photo-dialog" aria-label="Enlarged photo">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close enlarged photo">×</button>
+      <img class="dialog-image" id="dialog-image" alt="">
+      <p class="dialog-caption" id="dialog-caption"></p>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720">
+  <defs>
+    <linearGradient id="bg" x2=".95" y2="1"><stop stop-color="#f6e5ec"/><stop offset="1" stop-color="#e7dced"/></linearGradient>
+    <linearGradient id="ribbon" x2="1" y2="1"><stop stop-color="#d5b1c9"/><stop offset="1" stop-color="#b58cac"/></linearGradient>
+  </defs>
+  <rect width="640" height="720" fill="url(#bg)"/>
+  <circle cx="520" cy="170" r="110" fill="#fff8f1" opacity=".7"/>
+  <path d="M0 495Q170 390 315 500T640 465V720H0Z" fill="#f9f2ee" opacity=".85"/>
+  <path d="M82 220Q320 142 558 220" fill="none" stroke="url(#ribbon)" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/>
+  <g fill="#bc8eae"><path d="M132 205q-34-50-47-10-10 34 47 10m0 0q25-52 45-22 17 29-45 22" opacity=".8"/><path d="M503 205q-34-50-47-10-10 34 47 10m0 0q25-52 45-22 17 29-45 22" opacity=".8"/></g>
+  <g fill="#fff" opacity=".75"><circle cx="119" cy="366" r="9"/><circle cx="539" cy="379" r="7"/><circle cx="230" cy="145" r="5"/><circle cx="415" cy="560" r="8"/></g>
+  <g transform="translate(322 350)" fill="#efd9df"><ellipse cy="-76" rx="32" ry="57"/><ellipse cy="76" rx="32" ry="57"/><ellipse cx="-76" rx="57" ry="32"/><ellipse cx="76" rx="57" ry="32"/></g>
+  <circle cx="322" cy="350" r="34" fill="#d8b8ce"/>
+  <text x="320" y="630" text-anchor="middle" fill="#735e79" font-family="Georgia,serif" font-size="27" font-style="italic">replace with a favourite photo</text>
+</svg>
